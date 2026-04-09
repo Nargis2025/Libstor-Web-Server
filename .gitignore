@@ -1,0 +1,6 @@
+.env
+*.log
+*.gz
+*.sql
+backup/
+ssl/private/
